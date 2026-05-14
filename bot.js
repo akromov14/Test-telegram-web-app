@@ -6,7 +6,7 @@ const bot = new Telegraf(token);
 
 // TODO: Replace this with your actual deployed web app URL or an ngrok/localtunnel link for local testing.
 // Note: Telegram requires Web Apps to be served over HTTPS.
-const webAppUrl = 'https://example.com';
+const webAppUrl = 'https://test-telegram-web-app-sandy.vercel.app';
 
 bot.start((ctx) => {
     ctx.reply(
